@@ -1,0 +1,1307 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>AAROHAN 2026 | National Technocultural Festival Proposal</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+    <style>
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-dark: #0f172a;
+            --accent-amber: #d97706;
+            --accent-amber-light: #f59e0b;
+            --bg-light: #f8fafc;
+            --text-main: #334155;
+            --text-light: #64748b;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Oswald', sans-serif;
+            text-transform: uppercase;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        /* Section Styling */
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            padding: 80px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+            border-bottom: 1px solid #e2e8f0;
+            background-color: #ffffff;
+        }
+        
+        section:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        /* Common Elements */
+        .accent-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 8px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--accent-amber), var(--primary-navy));
+        }
+
+        .section-header {
+            margin-bottom: 3rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-underline {
+            width: 100px;
+            height: 6px;
+            background-color: var(--accent-amber);
+            border-radius: 3px;
+        }
+
+        /* Cards & Boxes */
+        .glass-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-color: var(--accent-amber);
+        }
+
+        /* Icons */
+        .icon-box {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--accent-amber);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        /* Decorative Backgrounds */
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            background-color: rgba(30, 58, 138, 0.03);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Floating Nav Button */
+        .floating-nav {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 50;
+            transition: all 0.3s ease;
+        }
+        
+        .floating-nav:hover {
+            transform: scale(1.1);
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+        
+        th {
+            background-color: var(--primary-navy);
+            color: #ffffff;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 100;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.8);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto;
+            border: 1px solid #888;
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 1000px;
+            position: relative;
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {transform: translateY(50px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+
+        /* Responsive Text */
+        @media (max-width: 768px) {
+            .section-title { font-size: 2.25rem; }
+            section { padding: 60px 20px; }
+            .floating-nav { bottom: 1.5rem; right: 1.5rem; }
+        }
+            html { scroll-behavior: smooth; }
+        nav { gap: 12px; box-shadow: 0 4px 24px #1222520b; }
+        #present { display: flex; gap: 8px; align-items: center; padding: 10px 14px; color: #1e3a8a; border-radius: 30px; border: 1px solid #1e3a8a40; font-weight: 600; font-size: 14px; }
+        #present:hover { background: #edf1ff; }
+        #home { background: radial-gradient(ellipse at top left, #e7edff, transparent 65%), radial-gradient(ellipse at bottom right,#fff1da,transparent 60%), white; }
+        #artists .group { height: 320px; background: linear-gradient(#11132720, #10082bf5), url('frontend/public/cover.webp') center/cover; border-radius: 20px; }
+        #artists .group img { display: none; }
+        #artists .group:nth-child(2n) { background-position: right; }
+        #artists .group:nth-child(2n+1) { background-position: left; }
+        #artists .group > div { background: linear-gradient(transparent, #0b061ee6); }
+        .bg-amber-500 { background-color: #f59e0b; }
+        .bg-amber-100 { background-color: #fef3c7; }
+        .text-amber-700 { color: #b45309; }
+        .text-amber-500 { color: #f59e0b; }
+        @media (max-width: 1040px) { nav > div:nth-child(2), #present span { display:none; } #present { margin-left: auto; } }
+        @media (max-width: 560px) { nav { padding: 12px !important; } nav > div:first-child { font-size: 15px !important; } nav a { padding: 10px !important; font-size: 12px !important; } #home h1 { font-size: 17vw; } section { padding-inline: 16px !important; } }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center">
+        <div class="font-bold text-xl text-blue-900 tracking-wider font-oswald">AAROHAN '26</div>
+        <div class="hidden md:flex space-x-6 text-sm font-semibold text-gray-600">
+            <a href="#home" class="hover:text-amber-600 transition">Home</a>
+            <a href="#objectives" class="hover:text-amber-600 transition">Objectives</a>
+            <a href="#schedule" class="hover:text-amber-600 transition">Schedule</a>
+            <a href="#finance" class="hover:text-amber-600 transition">Finance</a>
+            <a href="#artists" class="hover:text-amber-600 transition">Artists</a>
+            <a href="#sponsorship" class="hover:text-amber-600 transition">Model</a>
+        </div>
+        <button id="present" type="button" aria-label="Fullscreen" title="Fullscreen"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></svg><span>Fullscreen</span></button><a href="#support" class="bg-blue-900 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-800 transition shadow-md">Support Us</a>
+    </nav>
+
+    <!-- Floating Next Button -->
+    <button id="nextSlideBtn" class="floating-nav bg-amber-500 hover:bg-amber-600 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-2xl focus:outline-none focus:ring-4 focus:ring-amber-300">
+        <i class="fas fa-chevron-down"></i>
+    </button>
+
+    <!-- 1. Title Slide -->
+    <section id="home" class="items-center text-center relative overflow-hidden bg-white">
+        <div class="bg-circle w-[800px] h-[800px] -top-40 -right-40"></div>
+        <div class="bg-circle w-[500px] h-[500px] bottom-0 left-0 bg-amber-50 opacity-50"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <div class="mb-4 inline-block px-4 py-1 bg-amber-100 text-amber-700 rounded-full text-sm font-bold tracking-wide">PROPOSAL DOCUMENT</div>
+            <h1 class="text-7xl md:text-9xl font-bold text-blue-900 mb-2 tracking-tight">AAROHAN</h1>
+            <h2 class="text-4xl md:text-5xl font-light text-gray-400 mb-8 tracking-widest">2026</h2>
+            
+            <div class="w-24 h-1 bg-amber-500 mx-auto mb-10"></div>
+            
+            <p class="text-xl md:text-2xl text-gray-600 mb-2 font-light">National Technocultural Festival Proposal</p>
+            <p class="text-lg text-blue-800 font-bold">Indian Institute of Science Education and Research Bhopal</p>
+            
+            <div class="mt-12 flex flex-col md:flex-row justify-center gap-6">
+                <div class="px-8 py-4 bg-white shadow-lg rounded-xl border border-gray-100 flex items-center gap-4">
+                    <i class="fas fa-users text-amber-500 text-xl"></i>
+                    <div class="text-left">
+                        <p class="text-xs text-gray-400 uppercase">Presented By</p>
+                        <p class="font-bold text-gray-800">Aarohan Organising Team</p>
+                    </div>
+                </div>
+                <div class="px-8 py-4 bg-white shadow-lg rounded-xl border border-gray-100 flex items-center gap-4">
+                    <i class="far fa-calendar-alt text-amber-500 text-xl"></i>
+                    <div class="text-left">
+                        <p class="text-xs text-gray-400 uppercase">Proposed Window</p>
+                        <p class="font-bold text-gray-800">March 14–22, 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Objectives -->
+    <section id="objectives">
+        <div class="accent-bar"></div>
+        <div class="bg-circle w-96 h-96 top-20 right-0"></div>
+        
+        <div class="grid md:grid-cols-2 gap-12 items-center w-full">
+            <div class="section-header">
+                <h2 class="section-title">Objectives<br>of the Fest</h2>
+                <div class="section-underline"></div>
+                <p class="mt-6 text-lg text-gray-600 leading-relaxed max-w-md">
+                    Our primary goal is to establish a sustainable, high-impact platform that fosters technical innovation and cultural exchange on a national scale.
+                </p>
+            </div>
+
+            <div class="grid gap-6">
+                <!-- Card 1 -->
+                <div class="glass-card p-6 flex items-start gap-5">
+                    <div class="icon-box w-14 h-14 shrink-0 rounded-lg text-2xl">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">National Platform</h3>
+                        <p class="text-gray-600 text-sm">Conduct a four-day national inter-college technocultural festival engaging diverse institutions.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card p-6 flex items-start gap-5">
+                    <div class="icon-box w-14 h-14 shrink-0 rounded-lg text-2xl">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">Brand Visibility</h3>
+                        <p class="text-gray-600 text-sm">Strengthen IISER Bhopal’s national visibility and unique cultural identity.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-card p-6 flex items-start gap-5">
+                    <div class="icon-box w-14 h-14 shrink-0 rounded-lg text-2xl">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">Skill Development</h3>
+                        <p class="text-gray-600 text-sm">Enable practical student learning in leadership, teamwork, and large-scale event management.</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="glass-card p-6 flex items-start gap-5">
+                    <div class="icon-box w-14 h-14 shrink-0 rounded-lg text-2xl">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">Sustainability</h3>
+                        <p class="text-gray-600 text-sm">Create a financially self-sustaining fest model through corporate sponsorships and merchandise.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Scope & Theme -->
+    <section id="scope">
+        <div class="section-header w-full">
+            <h2 class="section-title">Fest Scope & Theme</h2>
+            <div class="section-underline"></div>
+        </div>
+
+        <div class="bg-blue-50 border-l-4 border-amber-500 p-6 rounded-r-lg mb-12 flex items-center shadow-sm">
+            <span class="font-oswald text-amber-600 text-2xl font-bold mr-6 uppercase tracking-wider">The Theme</span>
+            <p class="text-blue-900 text-lg font-medium">Integration of cultural, scientific, technical, and career-oriented domains.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 w-full h-full">
+            <div class="flex flex-col gap-6">
+                <h3 class="text-2xl text-gray-700 border-b pb-2 mb-2 flex items-center"><i class="fas fa-layer-group text-amber-500 mr-3"></i> Event Categories</h3>
+                <div class="glass-card p-6 flex items-center group">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-3xl mr-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-gray-800">Cultural & Technical</h4>
+                        <p class="text-gray-500">Music, Dance, Drama, Hackathons, Robotics, Coding</p>
+                    </div>
+                </div>
+                <div class="glass-card p-6 flex items-center group">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-3xl mr-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-gray-800">Technical</h4>
+                        <p class="text-gray-500">Hackathons, Robotics, Coding, Science Exhibitions</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col gap-6">
+                <h3 class="text-2xl text-gray-700 border-b pb-2 mb-2 flex items-center"><i class="fas fa-puzzle-piece text-amber-500 mr-3"></i> Components</h3>
+                <div class="glass-card p-4 flex items-center">
+                    <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center text-xl mr-4">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-800">Pro-Nights</h4>
+                        <p class="text-sm text-gray-500">Leading artists & performers</p>
+                    </div>
+                </div>
+                <div class="glass-card p-4 flex items-center">
+                    <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center text-xl mr-4">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-800">Workshops</h4>
+                        <p class="text-sm text-gray-500">Tech, entrepreneurship & design</p>
+                    </div>
+                </div>
+                <div class="glass-card p-4 flex items-center">
+                    <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center text-xl mr-4">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-800">Informal Zones</h4>
+                        <p class="text-sm text-gray-500">Gaming, quizzes & open mics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Schedule -->
+    <section id="schedule" class="bg-gray-50">
+        <div class="accent-bar"></div>
+        <div class="grid md:grid-cols-12 gap-10 w-full items-center">
+            
+            <!-- Date Hero -->
+            <div class="md:col-span-4 bg-blue-900 text-white p-10 rounded-2xl shadow-2xl text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500 opacity-10 rounded-full -mr-10 -mt-10"></div>
+                <p class="font-oswald text-3xl tracking-widest text-blue-200 mb-1">MARCH</p>
+                <p class="text-blue-100 mb-6 font-light">2026</p>
+                <p class="font-oswald text-7xl font-bold text-amber-400 mb-6">14–22</p>
+                <div class="inline-block bg-blue-800 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider text-amber-400 border border-blue-700">
+                    <i class="far fa-calendar-alt mr-2"></i> Proposed Window
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="md:col-span-8 relative pl-6">
+                <div class="absolute left-6 top-0 bottom-0 w-1 bg-gray-200 rounded-full"></div>
+                
+                <div class="relative pl-12 mb-10">
+                    <div class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 bg-white border-4 border-amber-500 rounded-full z-10"></div>
+                    <div class="glass-card p-6 flex items-center bg-white">
+                        <div class="text-amber-500 text-3xl mr-6"><i class="fas fa-hourglass-half"></i></div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-1">Event Duration</h3>
+                            <p class="text-gray-600">Four primary fest days to be scheduled within this window.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative pl-12 mb-10">
+                    <div class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 bg-white border-4 border-blue-900 rounded-full z-10"></div>
+                    <div class="glass-card p-6 flex items-center bg-white">
+                        <div class="text-blue-900 text-3xl mr-6"><i class="fas fa-moon"></i></div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-1">Academic Schedule</h3>
+                            <p class="text-gray-600">On academic days, all events will be strictly scheduled only after 6 PM.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative pl-12">
+                    <div class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 bg-white border-4 border-gray-400 rounded-full z-10"></div>
+                    <div class="glass-card p-6 flex items-center bg-white">
+                        <div class="text-gray-600 text-3xl mr-6"><i class="fas fa-file-signature"></i></div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-1">Administrative Request</h3>
+                            <p class="text-gray-600">Request for Friday (20/03/2026) academic leave to ensure smooth three-day continuous execution.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Participation & External (RESTORED) -->
+    <section id="participation">
+        <div class="section-header">
+            <h2 class="section-title">Why External Participation Matters</h2>
+            <div class="section-underline"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
+            <div class="glass-card p-8 border-t-4 border-amber-500">
+                <div class="w-14 h-14 bg-amber-100 rounded-xl flex items-center justify-center text-amber-600 text-2xl mb-6">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Revenue Generation</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Pass sales and merchandise purchases from non-IISER participants strengthen financial sustainability.</p>
+            </div>
+
+            <div class="glass-card p-8 border-t-4 border-blue-900">
+                <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-900 text-2xl mb-6">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Sponsorship Value</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Sponsors invest when visibility extends beyond the campus, improving brand exposure.</p>
+            </div>
+
+            <div class="glass-card p-8 border-t-4 border-gray-500">
+                <div class="w-14 h-14 bg-gray-100 rounded-xl flex items-center justify-center text-gray-700 text-2xl mb-6">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Institutional Visibility</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Engagement from multiple institutions elevates IISER Bhopal’s reputation as a cultural hub.</p>
+            </div>
+
+            <div class="glass-card p-8 border-t-4 border-blue-500 lg:col-span-1">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-500 text-2xl mb-6">
+                    <i class="fas fa-users-viewfinder"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Cultural Exchange</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Interaction with students from other institutions enriches the learning environment.</p>
+            </div>
+
+            <div class="glass-card p-8 border-t-4 border-green-500 lg:col-span-2 bg-gradient-to-r from-white to-green-50">
+                <div class="flex items-start">
+                    <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center text-green-600 text-2xl mb-6 mr-6 shrink-0">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Long-Term Growth</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Higher outreach leads to recurring sponsorships, stronger partnerships, and a self-sustaining festival ecosystem.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="security" class="bg-gray-100 text-gray-800 relative overflow-hidden py-16">
+    <!-- Light Background Icon -->
+    <div class="absolute right-0 bottom-0 text-gray-300 opacity-30 text-[20rem] -mb-20 -mr-20 pointer-events-none transform rotate-12">
+        <i class="fas fa-user-shield"></i>
+    </div>
+
+    <div class="section-header">
+        <h2 class="section-title text-gray-900">Security & Safety Protocol</h2>
+        <div class="section-underline bg-amber-500"></div>
+        <p class="text-gray-600 mt-2">
+            A multi-layered infrastructure designed to ensure safety, transparency, and seamless fest operations.
+        </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
+
+        <!-- Mandatory ID -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-amber-500 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-amber-600 mr-4 shrink-0">
+                <i class="fas fa-id-card"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Mandatory ID Verification</h4>
+                <p class="text-gray-600 text-sm">All attendees must carry a valid fest pass and institute-issued ID.</p>
+            </div>
+        </div>
+
+        <!-- Entry Checks -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-amber-500 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-amber-600 mr-4 shrink-0">
+                <i class="fas fa-search"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Gate Security Checks</h4>
+                <p class="text-gray-600 text-sm">Frisking, bag checks, and metal-detector screening at all entry points.</p>
+            </div>
+        </div>
+
+        <!-- Surveillance -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-amber-500 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-amber-600 mr-4 shrink-0">
+                <i class="fas fa-video"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Advanced Surveillance</h4>
+                <p class="text-gray-600 text-sm">24/7 CCTV monitoring, on-ground bouncers, and patrolling teams deployed.</p>
+            </div>
+        </div>
+
+        <!-- Zero Tolerance -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-red-400 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-red-500 mr-4 shrink-0">
+                <i class="fas fa-ban"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Zero-Tolerance Policy</h4>
+                <p class="text-gray-600 text-sm">Strict prohibition of alcohol, drugs, harassment, vandalism, and misconduct.</p>
+            </div>
+        </div>
+
+        <!-- Crowd Control -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-amber-500 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-amber-600 mr-4 shrink-0">
+                <i class="fas fa-users"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Crowd Control & Monitoring</h4>
+                <p class="text-gray-600 text-sm">Central command room with real-time crowd tracking and emergency response teams.</p>
+            </div>
+        </div>
+
+        <!-- Institute Coordination -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-amber-500 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-amber-600 mr-4 shrink-0">
+                <i class="fas fa-building-shield"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Institute & Police Coordination</h4>
+                <p class="text-gray-600 text-sm">Continuous coordination with Institute Security and local authorities.</p>
+            </div>
+        </div>
+
+        <!-- Medical Support -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-green-400 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-green-500 mr-4 shrink-0">
+                <i class="fas fa-ambulance"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">On-Site Medical Support</h4>
+                <p class="text-gray-600 text-sm">Ambulance, first-aid stations, and trained medical volunteers available at all times.</p>
+            </div>
+        </div>
+
+        <!-- Fire Safety -->
+        <div class="bg-white shadow-md p-6 rounded-xl border border-gray-200 hover:border-orange-400 transition duration-300 flex items-center">
+            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-orange-500 mr-4 shrink-0">
+                <i class="fas fa-fire-extinguisher"></i>
+            </div>
+            <div>
+                <h4 class="font-oswald text-lg text-gray-900">Fire & Hazard Safety</h4>
+                <p class="text-gray-600 text-sm">Fire extinguishers, marked emergency exits, and evacuation protocols implemented.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- 7. Institutional Support (Polished, Light Theme) -->
+<section id="support" class="bg-gray-50 text-gray-900 py-16">
+  <div class="container mx-auto px-6">
+    <!-- Header -->
+    <div class="section-header text-center max-w-3xl mx-auto mb-10">
+      <h2 class="section-title text-3xl md:text-4xl font-extrabold tracking-tight">Institutional Support</h2>
+      <div class="mx-auto mt-4 mb-2 w-28 h-1 rounded bg-amber-400"></div>
+      <p class="text-gray-600">Key operational and venue support committed by the institute to ensure safe, smooth and professional delivery.</p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Left: Operations & Safety -->
+      <article class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+        <header class="mb-6">
+          <h3 class="text-2xl font-bold text-slate-900 flex items-center gap-3">
+            <!-- shield SVG -->
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-amber-50 text-amber-600">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v4m0 0C8.5 7 5 8 4 11v5c0 4 4 5 8 5s8-1 8-5v-5c-1-3-4.5-4-8-4z"/>
+              </svg>
+            </span>
+            Operations & Safety
+          </h3>
+          <p class="text-sm text-gray-500 mt-2">Dedicated teams and resources for electrical, medical, fire & visitor safety.</p>
+        </header>
+
+        <div class="space-y-4">
+          <div class="flex items-start gap-4 p-3 rounded-lg hover:bg-gray-50 transition">
+            <span class="flex-none w-10 h-10 rounded-md bg-amber-50 text-amber-600 inline-flex items-center justify-center" aria-hidden="true">
+              <!-- hard hat -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2s-6 1-8 4v3h16V6c-2-3-8-4-8-4z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 12v2a8 8 0 0016 0v-2"/>
+              </svg>
+            </span>
+            <div>
+              <h4 class="text-sm font-semibold text-slate-800">IWD / Infrastructure Support</h4>
+              <p class="text-sm text-gray-500">Electrical distribution, potable water, drainage and temporary power points.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-3 rounded-lg hover:bg-gray-50 transition">
+            <span class="flex-none w-10 h-10 rounded-md bg-amber-50 text-amber-600 inline-flex items-center justify-center">
+              <!-- ambulance -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13v-2a2 2 0 012-2h3l1-3h6l1 3h3a2 2 0 012 2v2"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17a2 2 0 11-4 0 2 2 0 014 0zM21 17a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </span>
+            <div>
+              <h4 class="text-sm font-semibold text-slate-800">Medical & Emergency Response</h4>
+              <p class="text-sm text-gray-500">On-site ambulance, first-aid stations and paramedical staff during event hours.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-3 rounded-lg hover:bg-gray-50 transition">
+            <span class="flex-none w-10 h-10 rounded-md bg-amber-50 text-amber-600 inline-flex items-center justify-center">
+              <!-- fire -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2s4 3 4 7a4 4 0 11-8 0c0-4 4-7 4-7z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 18a4 4 0 008 0"/>
+              </svg>
+            </span>
+            <div>
+              <h4 class="text-sm font-semibold text-slate-800">Fire Safety Supervision</h4>
+              <p class="text-sm text-gray-500">Coordination with campus fire services, extinguishers & evacuation plans.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-3 rounded-lg hover:bg-gray-50 transition">
+            <span class="flex-none w-10 h-10 rounded-md bg-amber-50 text-amber-600 inline-flex items-center justify-center">
+              <!-- staff -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11c1.657 0 3-1.343 3-3S17.657 5 16 5s-3 1.343-3 3 1.343 3 3 3z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/>
+              </svg>
+            </span>
+            <div>
+              <h4 class="text-sm font-semibold text-slate-800">Campus Staff Coordination</h4>
+              <p class="text-sm text-gray-500">Support from LHC, security and maintenance teams for logistics & crowd flow.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-3 rounded-lg hover:bg-gray-50 transition">
+            <span class="flex-none w-10 h-10 rounded-md bg-amber-50 text-amber-600 inline-flex items-center justify-center">
+              <!-- bed -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 7h18v10H3z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 7v6"/>
+              </svg>
+            </span>
+            <div>
+              <h4 class="text-sm font-semibold text-slate-800">Artist Hospitality</h4>
+              <p class="text-sm text-gray-500">Reserved visitor-hostel rooms, dedicated check-in desk and green rooms.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Right: Proposed Venues -->
+      <aside class="relative overflow-hidden rounded-2xl p-8 shadow-sm border border-gray-100 bg-gradient-to-tr from-white to-amber-50">
+        <!-- decorative marker -->
+        <div class="absolute right-6 top-4 text-7xl text-amber-100 opacity-30 pointer-events-none">📍</div>
+
+        <header class="mb-6 relative z-10">
+          <h3 class="text-2xl font-bold text-slate-900">Proposed Venues</h3>
+          <p class="text-sm text-gray-500 mt-2">Selected locations and recommended uses based on capacity & access.</p>
+        </header>
+
+        <div class="space-y-6 relative z-10">
+          <div class="flex items-start gap-4">
+            <div class="flex-none w-12 h-12 rounded-lg bg-amber-100 inline-flex items-center justify-center text-amber-600">
+              <!-- ground -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="6" width="20" height="12" rx="2" ry="2"/>
+                <path d="M2 10h20"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-lg font-semibold text-slate-800">Athletic Ground</h4>
+              <p class="text-sm text-gray-600">Main stage & Pro-Nights — large capacity, good load-in routes and power access.</p>
+              <p class="text-xs text-gray-500 mt-1">Recommended: tiered barricades, dedicated FOH & artist entry points.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="flex-none w-12 h-12 rounded-lg bg-amber-100 inline-flex items-center justify-center text-amber-600">
+              <!-- football -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="8"/>
+                <path d="M12 6v12M6 12h12"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-lg font-semibold text-slate-800">Old Football Ground</h4>
+              <p class="text-sm text-gray-600">Daytime exhibitions, workshops and secondary stages — easy spectator flow.</p>
+              <p class="text-xs text-gray-500 mt-1">Recommended: modular stalls & shaded walkways.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="flex-none w-12 h-12 rounded-lg bg-amber-100 inline-flex items-center justify-center text-amber-600">
+              <!-- utensils -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M7 7v10M11 7v10M15 7v10"/>
+                <path d="M3 21h18"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-lg font-semibold text-slate-800">Mess 1 Ground</h4>
+              <p class="text-sm text-gray-600">Food court, casual seating and informal zones — high footfall and easy servicing.</p>
+              <p class="text-xs text-gray-500 mt-1">Recommended: hygiene stations and waste-management plan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- quick venue summary row -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-center relative z-10">
+          <div class="p-3 rounded-lg bg-white border border-gray-100 shadow-sm">
+            <div class="text-xs font-semibold text-gray-500">Closest Power</div>
+            <div class="text-sm font-bold text-slate-800 mt-1">Main Panel (50kVA)</div>
+          </div>
+          <div class="p-3 rounded-lg bg-white border border-gray-100 shadow-sm">
+            <div class="text-xs font-semibold text-gray-500">Access</div>
+            <div class="text-sm font-bold text-slate-800 mt-1">Vehicle & Service Lanes</div>
+          </div>
+          <div class="p-3 rounded-lg bg-white border border-gray-100 shadow-sm">
+            <div class="text-xs font-semibold text-gray-500">Nearby Facilities</div>
+            <div class="text-sm font-bold text-slate-800 mt-1">Hostel, Toilets & Mess</div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- 8. Finance (UPDATED with Button) -->
+    <section id="finance">
+        <div class="section-header">
+            <h2 class="section-title">Financial Proposal</h2>
+            <div class="section-underline"></div>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8 w-full">
+            <!-- Summary Cards -->
+            <div class="lg:col-span-1 space-y-6">
+                <div class="bg-blue-900 rounded-2xl p-8 text-white shadow-xl relative overflow-hidden">
+                    <i class="fas fa-university absolute bottom-4 right-4 text-8xl text-blue-800 opacity-50"></i>
+                    <p class="text-blue-200 font-medium uppercase tracking-wide mb-2">Institutional Grant</p>
+                    <p class="text-5xl font-bold font-oswald text-amber-400">₹ 50 Lakhs</p>
+                    <p class="text-xs text-blue-300 mt-2">Requested allocation</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 text-gray-800 shadow-lg border border-gray-100 relative overflow-hidden">
+                    <p class="text-gray-500 font-medium uppercase tracking-wide mb-2">Advance Required</p>
+                    <p class="text-4xl font-bold font-oswald text-blue-900">₹ 5,00,000</p>
+                    <p class="text-xs text-gray-400 mt-2">For initial booking confirmations</p>
+                </div>
+
+                <!-- Detailed View Button (ADDED) -->
+                <button onclick="openModal()" class="w-full bg-amber-500 hover:bg-amber-600 text-black font-bold py-4 rounded-xl shadow-lg transition transform hover:scale-105 flex items-center justify-center gap-3">
+                    <i class="fas fa-list-ul"></i>
+                    View Detailed Breakdown
+                </button>
+            </div>
+
+            <!-- Budget Table -->
+            <div class="lg:col-span-2 bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
+                <div class="p-6 bg-gray-50 border-b border-gray-200">
+                    <h3 class="text-xl font-bold text-gray-800">Budget Summary</h3>
+                </div>
+                <div class="overflow-x-auto">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="w-2/3">Expense Head</th>
+                                <th class="w-1/3 text-right">Estimated Cost</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Stage & Production <span class="text-xs text-gray-400 block">Sound, lights, LED walls, trussing</span></td>
+                                <td class="text-right font-mono">₹ 38,00,000</td>
+                            </tr>
+                            <tr>
+                                <td>Artist Hospitality <span class="text-xs text-gray-400 block">Travel, stay, riders</span></td>
+                                <td class="text-right font-mono">₹ 8,00,000</td>
+                            </tr>
+                            <tr>
+                                <td>Event Mgmt & Goodies</td>
+                                <td class="text-right font-mono">₹ 2,00,000</td>
+                            </tr>
+                            <tr>
+                                <td>Marketing & Branding</td>
+                                <td class="text-right font-mono">₹ 1,00,000</td>
+                            </tr>
+                            <tr>
+                                <td>Miscellaneous</td>
+                                <td class="text-right font-mono">₹ 1,00,000</td>
+                            </tr>
+                            <tr>
+                                <td>TOTAL ESTIMATED EXPENSE</td>
+                                <td class="text-right font-mono text-xl">₹ 49,00,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-4 text-right text-xs text-gray-400 italic bg-gray-50">
+                    * Budget allocation remains flexible within the approved grant limit.
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- 9. Artists Slide (LIGHT THEME, CLEAN & ATTRACTIVE) -->
+<section id="artists" class="bg-gray-100 text-gray-900 py-20 relative overflow-hidden">
+
+    <!-- Background Accent -->
+    <div class="absolute right-[-200px] top-[-200px] w-[500px] h-[500px] bg-amber-200 rounded-full opacity-40 blur-3xl"></div>
+
+    <!-- Header -->
+    <div class="section-header text-center w-full relative z-10 mb-12">
+        <h2 class="section-title text-4xl font-bold text-gray-900">Proposed Artist Recommended</h2>
+        <div class="w-24 h-1 bg-amber-500 mx-auto mt-3 mb-4 rounded"></div>
+        <p class="text-gray-600 text-lg">Curated national talent envisioned for the Pro-Nights</p>
+    </div>
+
+    <!-- Artists Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 w-full relative z-10 px-6">
+
+        <!-- Artist 1 -->
+        <div class="group relative overflow-hidden rounded-2xl h-[420px] border border-gray-300 bg-white shadow-md hover:shadow-xl transition-all duration-300">
+            <img data-original-src="soun.jpg" alt="Artist 1"
+                 class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-gray-900/80 to-transparent">
+                <span class="bg-amber-500 text-black text-xs font-bold px-2 py-1 rounded mb-2 inline-block"></span>
+                <h3 class="text-2xl font-bold text-white">Sonu Nigam</h3>
+                <p class="text-sm text-gray-200">playback singer and music director </p>
+            </div>
+        </div>
+
+        <!-- Artist 2 -->
+        <div class="group relative overflow-hidden rounded-2xl h-[420px] border border-gray-300 bg-white shadow-md hover:shadow-xl transition-all duration-300">
+            <img data-original-src="vishal.jpg" alt="Artist 2"
+                 class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-gray-900/80 to-transparent">
+                <span class="text-white text-xs font-bold px-2 py-1 rounded mb-2 inline-block"></span>
+                <h3 class="text-2xl font-bold text-white">Vishal Mishra</h3>
+                <p class="text-sm text-gray-200">Indian musical composer and singer</p>
+            </div>
+        </div>
+
+        <!-- Artist 3 -->
+        <div class="group relative overflow-hidden rounded-2xl h-[420px] border border-gray-300 bg-white shadow-md hover:shadow-xl transition-all duration-300">
+            <img data-original-src="shreya.jpg" alt="Artist 3"
+                 class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-gray-900/80 to-transparent">
+                <span class="text-white text-xs font-bold px-2 py-1 rounded mb-2 inline-block"></span>
+                <h3 class="text-2xl font-bold text-white">Shreya Ghoshal</h3>
+                <p class="text-sm text-gray-200">Indian playback singer</p>
+            </div>
+        </div>
+
+        <!-- Artist 4 -->
+        <div class="group relative overflow-hidden rounded-2xl h-[420px] border border-gray-300 bg-white shadow-md hover:shadow-xl transition-all duration-300">
+            <img data-original-src="jubin.jpg" alt="Artist 4"
+                 class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-gray-900/80 to-transparent">
+                <span class="text-white text-xs font-bold px-2 py-1 rounded mb-2 inline-block"></span>
+                <h3 class="text-2xl font-bold text-white">Jubin Nautiyal</h3>
+                <p class="text-sm text-gray-200">Indian playback singer</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- 10. Sponsorship Model -->
+    <section id="sponsorship" class="bg-gray-50">
+        <div class="section-header text-center">
+            <h2 class="section-title">Sponsorship & Revenue Model</h2>
+            <div class="w-24 h-1 bg-amber-500 mx-auto rounded"></div>
+            <p class="text-gray-500 mt-4 max-w-2xl mx-auto">Direct-to-Vendor financial framework ensuring transparency, operational efficiency, and zero liability for the institute.</p>
+        </div>
+
+        <div class="max-w-5xl mx-auto w-full">
+            <!-- Diagram -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100 mb-10 flex flex-col md:flex-row items-center justify-between gap-8">
+                
+                <!-- Sources -->
+                <div class="space-y-3 w-full md:w-1/4">
+                    <div class="p-3 bg-gray-50 rounded-lg border-l-4 border-amber-400 font-bold text-gray-700 text-sm shadow-sm">Sponsorships</div>
+                    <div class="p-3 bg-gray-50 rounded-lg border-l-4 border-amber-400 font-bold text-gray-700 text-sm shadow-sm">Pass Income</div>
+                    <div class="p-3 bg-gray-50 rounded-lg border-l-4 border-amber-400 font-bold text-gray-700 text-sm shadow-sm">Merchandise</div>
+                </div>
+
+                <!-- Arrow -->
+                <div class="flex-1 flex flex-col items-center text-center">
+                    <div class="bg-amber-100 text-amber-800 px-4 py-1 rounded-full text-xs font-bold uppercase mb-2">Direct Transfer</div>
+                    <div class="h-1 w-full bg-gray-200 relative rounded">
+                        <div class="absolute right-0 -top-1.5 w-0 h-0 border-t-4 border-b-4 border-l-8 border-transparent border-l-gray-300"></div>
+                    </div>
+                    <div class="mt-4 border border-dashed border-red-300 bg-red-50 text-red-600 px-3 py-1 rounded text-xs">
+                        <i class="fas fa-ban mr-1"></i> No SAC/DoSA Account Processing
+                    </div>
+                </div>
+
+                <!-- Destination -->
+                <div class="w-full md:w-1/3 bg-blue-900 text-white p-6 rounded-xl text-center shadow-lg">
+                    <i class="fas fa-building text-3xl text-amber-400 mb-3"></i>
+                    <h4 class="font-oswald text-xl mb-1">Artist Mgmt Agency</h4>
+                    <p class="text-xs text-blue-200">Funds utilized directly for booking headline artists & production.</p>
+                </div>
+            </div>
+
+            <!-- Benefits -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 text-center hover:-translate-y-1 transition">
+                    <i class="fas fa-shield-alt text-4xl text-green-500 mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2">Zero Liability</h4>
+                    <p class="text-sm text-gray-500">Institute holds no financial risk.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 text-center hover:-translate-y-1 transition">
+                    <i class="fas fa-file-contract text-4xl text-blue-500 mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2">Formal Governance</h4>
+                    <p class="text-sm text-gray-500">Strict MoU ensures compliance.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 text-center hover:-translate-y-1 transition">
+                    <i class="fas fa-search-dollar text-4xl text-amber-500 mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2">Total Transparency</h4>
+                    <p class="text-sm text-gray-500">Clear audit trail, no cash handling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Conclusion (Light Theme, Premium Design) -->
+<section id="conclusion" class="bg-gray-50 text-gray-900 py-24 relative overflow-hidden flex flex-col items-center">
+
+    <!-- Soft Background Accent -->
+    <div class="absolute w-[650px] h-[650px] bg-amber-100 rounded-full opacity-30 blur-3xl top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto text-center px-6">
+
+        <!-- Quote Icon -->
+        <div class="w-16 h-16 bg-amber-500 text-white rounded-full flex items-center justify-center text-3xl mx-auto mb-8 shadow-md">
+            <i class="fas fa-quote-right"></i>
+        </div>
+
+        <!-- Heading -->
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
+            Final Vision
+        </h2>
+
+        <!-- Statement -->
+        <p class="text-xl md:text-2xl text-gray-600 italic leading-relaxed font-light mb-12">
+            “AAROHAN 2026 represents a strategic opportunity to elevate IISER Bhopal's national presence. 
+            By integrating rigorous academic values with vibrant cultural expression, we create a platform that 
+            nurtures innovation, leadership, excellence, and community. Our team is prepared to execute this 
+            vision with precision and professionalism.”
+        </p>
+
+        <!-- CTA Button -->
+        <button class="bg-blue-900 text-white px-12 py-4 rounded-full font-semibold text-lg uppercase tracking-wider shadow-lg hover:bg-blue-800 transition transform hover:scale-105">
+            Awaiting Approval
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <div class="absolute bottom-6 w-full text-center text-gray-500 text-sm">
+        <p>&copy; 2025 - 26 Student Activity Council, IISER Bhopal</p>
+    </div>
+</section>
+
+
+    <!-- Detailed Budget Modal (ADDED) -->
+    <div id="budgetModal" class="modal">
+        <div class="modal-content overflow-hidden flex flex-col h-[90vh]">
+            <!-- Header -->
+            <div class="bg-blue-900 p-6 flex justify-between items-center text-white shrink-0">
+                <h2 class="text-2xl font-oswald tracking-wide">Detailed Financial Breakdown</h2>
+                <button onclick="closeModal()" class="text-white hover:text-amber-500 text-2xl transition"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <!-- Scrollable Content -->
+            <div class="p-8 overflow-y-auto flex-grow bg-gray-50">
+                
+                <!-- 1. Stage & Production -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 mb-8 overflow-hidden">
+                    <div class="bg-gray-100 px-6 py-4 border-b border-gray-200">
+                        <h3 class="font-bold text-lg text-blue-900">1. Stage & Production Setup</h3>
+                        <p class="text-xs text-gray-500">Approx ₹38,00,000 (Depends on Artiste Tech Rider)</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="text-sm">
+                            <thead class="bg-gray-50 text-gray-600 uppercase text-xs">
+                                <tr>
+                                    <th class="py-3 px-6">Description</th>
+                                    <th class="py-3 px-6">Details</th>
+                                    <th class="py-3 px-6 text-center">Quantity</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100">
+                                <tr><td>Top linear Array Speaker</td><td>Panther Series</td><td class="text-center">20 x 3</td></tr>
+                                <tr><td>Bass Speaker Meyer/JBL</td><td>Panther/Leo/JBL VTX</td><td class="text-center">20 x 3</td></tr>
+                                <tr><td>Lights (Techrider based)</td><td>LED Par (250+), Sharpie (60+), Blenders (20+)</td><td class="text-center">1 Set</td></tr>
+                                <tr><td>CO2 Jets</td><td>SFX Requirement</td><td class="text-center">6</td></tr>
+                                <tr><td>Confetti Blower</td><td>SFX Requirement</td><td class="text-center">4</td></tr>
+                                <tr><td>Mines, Comets, Stadium shots</td><td>SFX Requirement</td><td class="text-center">60</td></tr>
+                                <tr><td>Security</td><td>Bouncers (45), CCTV (20), Crowd Control (1)</td><td class="text-center">-</td></tr>
+                                <tr><td>Ground Covering</td><td>600*150*10</td><td class="text-center">1</td></tr>
+                                <tr><td>LED Wall</td><td>-</td><td class="text-center">2500 sqft</td></tr>
+                                <tr><td>Stage (Ramp, Riser)</td><td>80*60*5, 32*16*5, 80*8*8</td><td class="text-center">1 Set</td></tr>
+                                <tr><td>Genset (125kV)</td><td>With Diesel</td><td class="text-center">1</td></tr>
+                                <tr><td>Miscellaneous</td><td>Baricading, Chairs, Vanity, Mixers, Truss</td><td class="text-center">-</td></tr>
+                            </tbody>
+                            <tfoot class="bg-blue-50">
+                                <tr>
+                                    <td colspan="2" class="font-bold text-blue-900 py-3 px-6">Total Stage & Production</td>
+                                    <td class="font-bold text-blue-900 text-right py-3 px-6">₹ 38,00,000</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 2. Hospitality -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 mb-8 overflow-hidden">
+                    <div class="bg-gray-100 px-6 py-4 border-b border-gray-200">
+                        <h3 class="font-bold text-lg text-blue-900">2. Artist Hospitality & Logistics</h3>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="text-sm">
+                            <thead class="bg-gray-50 text-gray-600 uppercase text-xs">
+                                <tr>
+                                    <th class="py-3 px-6">Particulars</th>
+                                    <th class="py-3 px-6">Rate / Details</th>
+                                    <th class="py-3 px-6 text-right">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100">
+                                <tr>
+                                    <td>Flight Bookings</td>
+                                    <td>Artist + Guest (40 Pax @ ₹16k)</td>
+                                    <td class="text-right">₹ 6,40,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Local Travel/Commute</td>
+                                    <td>4 Days @ ₹15k/day</td>
+                                    <td class="text-right">₹ 60,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Food / Stay / Hospitality</td>
+                                    <td>According to rider</td>
+                                    <td class="text-right">₹ 1,00,000</td>
+                                </tr>
+                            </tbody>
+                            <tfoot class="bg-blue-50">
+                                <tr>
+                                    <td colspan="2" class="font-bold text-blue-900 py-3 px-6">Total Hospitality</td>
+                                    <td class="font-bold text-blue-900 text-right py-3 px-6">₹ 8,00,000</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 3. Event Management -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 mb-8 overflow-hidden">
+                    <div class="bg-gray-100 px-6 py-4 border-b border-gray-200">
+                        <h3 class="font-bold text-lg text-blue-900">3. Event Management & Goodies</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-4 p-4">
+                         <!-- Left Col -->
+                         <div class="space-y-2 text-sm">
+                            <div class="flex justify-between border-b py-2"><span>National Hackathon</span> <span class="font-mono font-bold">₹40,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Open Air Screening (LED)</span> <span class="font-mono font-bold">₹30,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Light Dance + Guest Talk</span> <span class="font-mono font-bold">₹30,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Cultural Workshops</span> <span class="font-mono font-bold">₹15,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Guest Talk (2)</span> <span class="font-mono font-bold">₹15,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Coding Club Event</span> <span class="font-mono font-bold">₹10,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Technical Workshops</span> <span class="font-mono font-bold">₹10,000</span></div>
+                         </div>
+                         <!-- Right Col -->
+                         <div class="space-y-2 text-sm">
+                            <div class="flex justify-between border-b py-2"><span>Battle of Bands</span> <span class="font-mono font-bold">₹10,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Dance Battle</span> <span class="font-mono font-bold">₹7,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Sarcasm Circus</span> <span class="font-mono font-bold">₹7,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Fashion Show</span> <span class="font-mono font-bold">₹7,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>ThrottleX (RC Racing)</span> <span class="font-mono font-bold">₹7,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Solo Dance</span> <span class="font-mono font-bold">₹7,000</span></div>
+                            <div class="flex justify-between border-b py-2"><span>Bollywood Night + Games</span> <span class="font-mono font-bold">₹5,000</span></div>
+                         </div>
+                    </div>
+                    <div class="bg-blue-50 p-4 flex justify-between font-bold text-blue-900 border-t border-blue-100">
+                        <span>Total Event Management</span>
+                        <span>₹ 2,00,000</span>
+                    </div>
+                </div>
+
+                <!-- 4. Marketing -->
+                 <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                    <div class="bg-gray-100 px-6 py-4 border-b border-gray-200">
+                        <h3 class="font-bold text-lg text-blue-900">4. Marketing & Branding</h3>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="text-sm">
+                            <thead class="bg-gray-50 text-gray-600 uppercase text-xs">
+                                <tr>
+                                    <th class="py-3 px-6">Particulars</th>
+                                    <th class="py-3 px-6">Quantity</th>
+                                    <th class="py-3 px-6 text-right">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100">
+                                <tr>
+                                    <td>Ads (Insta/Meta) + Influencer + College Promo</td>
+                                    <td>4 ads for 30 days</td>
+                                    <td class="text-right">₹ 50,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Posters (₹10/pc)</td>
+                                    <td>500</td>
+                                    <td class="text-right">₹ 5,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Banners (₹500/pc)</td>
+                                    <td>10</td>
+                                    <td class="text-right">₹ 5,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Hoardings (₹20k/pc)</td>
+                                    <td>2</td>
+                                    <td class="text-right">₹ 40,000</td>
+                                </tr>
+                            </tbody>
+                            <tfoot class="bg-blue-50">
+                                <tr>
+                                    <td colspan="2" class="font-bold text-blue-900 py-3 px-6">Total Marketing</td>
+                                    <td class="font-bold text-blue-900 text-right py-3 px-6">₹ 1,00,000</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Footer -->
+            <div class="bg-gray-100 p-4 text-center border-t border-gray-200 shrink-0">
+                <button onclick="closeModal()" class="bg-blue-900 hover:bg-blue-800 text-white px-6 py-2 rounded-lg font-bold">Close Breakdown</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+                const present = document.getElementById('present');
+        present.onclick = async () => {
+            try {
+                if (document.fullscreenElement) await document.exitFullscreen();
+                else await document.documentElement.requestFullscreen();
+            } catch { alert('Use the fullscreen option in your browser menu.'); }
+        };
+        document.addEventListener('fullscreenchange', () => {
+            const label = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
+            present.title = label;
+            present.setAttribute('aria-label', label);
+            present.querySelector('span').textContent = label;
+        });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+        const modal = document.getElementById("budgetModal");
+
+        function openModal() {
+            modal.style.display = "block";
+            document.body.style.overflow = "hidden"; // Prevent background scrolling
+        }
+
+        function closeModal() {
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+
+        // Close modal if clicked outside content
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Floating Navigation Logic
+        const sections = [
+            'home', 'objectives', 'scope', 'schedule', 'participation', 'security', 'support', 'finance', 'artists', 
+            'sponsorship', 'conclusion'
+        ];
+        
+        const navBtn = document.getElementById('nextSlideBtn');
+        const navIcon = navBtn.querySelector('i');
+
+        // Scroll to next section logic
+        navBtn.addEventListener('click', function() {
+            let currentSectionIndex = -1;
+            
+            // Find which section is currently most visible
+            sections.forEach((id, index) => {
+                const el = document.getElementById(id);
+                if (el) {
+                    const rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight / 2) {
+                        currentSectionIndex = index;
+                    }
+                }
+            });
+
+            // If we are at the end, scroll to top, otherwise scroll next
+            if (currentSectionIndex >= sections.length - 1) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                // If current section is not identified (e.g. at top), default to index 0
+                const nextIndex = currentSectionIndex + 1;
+                const nextSection = document.getElementById(sections[nextIndex]);
+                if(nextSection) {
+                    nextSection.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    // Fallback for home
+                    document.getElementById('objectives').scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+
+        // Update Button Icon based on scroll position
+        window.addEventListener('scroll', () => {
+            const conclusion = document.getElementById('conclusion');
+            const rect = conclusion.getBoundingClientRect();
+            
+            // If Conclusion is visible
+            if (rect.top < window.innerHeight && rect.bottom >= 0) {
+                navIcon.className = 'fas fa-arrow-up'; // Change to "Top"
+                navBtn.classList.remove('bg-amber-500');
+                navBtn.classList.add('bg-blue-600');
+            } else {
+                navIcon.className = 'fas fa-chevron-down'; // Change to "Next"
+                navBtn.classList.add('bg-amber-500');
+                navBtn.classList.remove('bg-blue-600');
+            }
+        });
+    </script>
+</body>
+</html>
+
+

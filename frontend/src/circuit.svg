@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 240">
+  <defs>
+    <linearGradient id="light">
+      <stop stop-color="#101c36"/>
+      <stop offset=".8" stop-color="#1745a0"/>
+      <stop offset="1" stop-color="#112967"/>
+    </linearGradient>
+    <g id="wires" fill="none" stroke="#63ceff" stroke-width="2">
+      <path d="M-54 0h-135l-65-65h-131M-54-12h-117l-65-65h-65l-54-54M-54-24h-97l-65-65h-64l-46-46M-54-36h-71l-84-84M-54 12h-135l-65 65h-75M-54 24h-99l-81 81h-135M-54 36h-72l-94 94"/>
+      <circle cx="-385" cy="-65" r="5"/><circle cx="-329" cy="77" r="5"/><circle cx="-369" cy="105" r="5"/>
+    </g>
+  </defs>
+  <path fill="url(#light)" d="M0 0h800v240H0z"/>
+  <g transform="translate(601 112) rotate(-15)">
+    <use xlink:href="#wires"/><use xlink:href="#wires" transform="rotate(180)"/>
+    <use xlink:href="#wires" transform="rotate(90)"/><use xlink:href="#wires" transform="rotate(270)"/>
+    <rect x="-54" y="-54" width="108" height="108" rx="10" stroke="#9bdbff" stroke-width="3" fill="#0d1a38"/>
+    <rect x="-43" y="-43" width="86" height="86" rx="5" stroke="#4ba0ff" fill="#1b49a7"/>
+    <path d="M0-38 7-10 32-20 13 0 32 20 7 10 0 38-7 10-32 20-13 0-32-20-7-10Z" fill="#e3f5ff"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+﻿node_modules/
+dist/
+.env
+.local-db/
+*.dat
+*.wav
+test-results/
+playwright-report/
+*.tmp
+.photos/
