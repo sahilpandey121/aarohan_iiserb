@@ -6,7 +6,7 @@ try {
 const page=await browser.newPage({reducedMotion:'reduce'});
 page.on('pageerror',e=>console.log(e.message));
 page.on('response',res=>{if(res.status()>=400)console.log(res.status(),res.url())});
-await page.goto('http://127.0.0.1:5173/fest_aarohan/',{waitUntil:'networkidle'});
+await page.goto('http://127.0.0.1:5173/',{waitUntil:'networkidle'});
 for(const [width,height] of [[1440,900],[390,844],[892,877],[768,1024],[1280,720],[320,630]]){
  await page.setViewportSize({width,height});
  await page.evaluate(()=>document.fonts.ready);

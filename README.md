@@ -12,7 +12,7 @@ npm.cmd ci
 npm.cmd run dev -- --host 127.0.0.1
 ```
 
-Open [the festival](http://127.0.0.1:5173/fest_aarohan/). The install step is only needed for a fresh copy or after dependency changes.
+Open [the festival](http://127.0.0.1:5173/). The install step is only needed for a fresh copy or after dependency changes.
 
 ## Content
 
@@ -24,7 +24,9 @@ Open [the festival](http://127.0.0.1:5173/fest_aarohan/). The install step is on
 
 ## Test and publish
 
-From `frontend`, run `npm.cmd test` with Chrome installed. Playwright starts a temporary server on port 5192. Run `npm.cmd run build` to generate `frontend/dist`. Serve only that directory under `/fest_aarohan/`, with its index.html as the client-side fallback. Keep the backend, proposal and local reference files outside the public web root.
+From `frontend`, run `npm.cmd test` with Chrome installed. Playwright starts a temporary server on port 5192. Run `npm.cmd run build` to generate `frontend/dist`.
+
+On Vercel, set the root directory to `frontend`, the framework preset to Vite, the build command to `npm run build`, and the output directory to `dist`. Open the deployment at `/`. The rewrite in `frontend/vercel.json` serves the app for direct visits to client-side routes. Keep the backend, proposal and local reference files outside the public web root.
 
 ## Photo sources
 
